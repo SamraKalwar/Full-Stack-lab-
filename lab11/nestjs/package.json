@@ -1,0 +1,39 @@
+{
+  "name": "nestjs-ecommerce-store",
+  "version": "1.0.0",
+  "description": "NestJS E-Commerce Store with TypeORM Database Integration (SQLite / PostgreSQL)",
+  "scripts": {
+    "build": "nest build",
+    "start": "node dist/main.js",
+    "start:dev": "nest start --watch",
+    "setup:env": "node scripts/setup-env.js",
+    "db:check": "ts-node src/database/db-check.ts",
+    "db:migrate": "ts-node src/database/db-migrate.ts",
+    "db:seed": "ts-node src/database/db-seed.ts",
+    "test:flow": "node scripts/ecommerce-client.js",
+    "test:e2e": "node scripts/verify-e2e.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.3.0",
+    "@nestjs/config": "^3.2.0",
+    "@nestjs/core": "^10.3.0",
+    "@nestjs/platform-express": "^10.3.0",
+    "@nestjs/typeorm": "^10.0.2",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.5",
+    "reflect-metadata": "^0.2.1",
+    "rxjs": "^7.8.1",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.3.2",
+    "@nestjs/schematics": "^10.1.1",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.3.3"
+  }
+}
